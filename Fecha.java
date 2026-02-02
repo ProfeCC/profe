@@ -1,14 +1,14 @@
-
+﻿
 public class Fecha {
-
+//declaración de atributos
 	private int dia;
 	private int mes;
-	private int anio;
+	private int annio;
 	
-	public Fecha(int dia, int mes, int anio) {
+	public Fecha(int dia, int mes, int annio) {
 		this.dia = dia;
 		this.mes = mes;
-		this.anio = anio;
+		this.annio = annio;
 	}
 
 	public boolean valida() {
@@ -29,7 +29,7 @@ public class Fecha {
 			break;	
 		case 2:
 			//verificación bisiesto
-			if((anio%400==0) || ((anio%400==0) && (anio%100!=0)))
+			if((annio%400==0) || ((annio%400==0) && (annio%100!=0)))
 				diasMes=29;
 			else
 				diasMes=28;
